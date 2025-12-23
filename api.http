@@ -1,0 +1,11 @@
+POST  http://localhost:3333/trips
+Content-Type: application/json
+
+{
+  "destination": "Ushuaia, Argentina",
+  "startsAt": "2026-01-01T00:00:00Z",
+  "endsAt": "2026-01-20T00:00:00Z",
+  "ownerName": "Maria Garcia",
+  "ownerEmail": "maria.garcia@example.com",
+  "emailsToInvite": ["jorgecosta@gmail.com", "jessicaflorenco@gmail.com"]
+}
